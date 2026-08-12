@@ -1,0 +1,5 @@
+sim/work/
+*.vcd
+*.wlf
+*.jou
+*.log
