@@ -1,19 +1,4 @@
-# RCA Project Notes
 
-## Registered testbench timing note
-
-In `tb_rca_4bit_registered.sv`, the sequence:
-
-```verilog
-@(posedge clk);
-#1;
-```
-
-means:
-- `@(posedge clk)` waits for the clock rising edge.
-- `#1` then waits one more time unit after the edge.
-
-This is used so the registered outputs have a small settle time before the testbench samples or prints them.
 
 ## Run commands
 
